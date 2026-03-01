@@ -1,5 +1,5 @@
 
-# 🏠 House Price Prediction – Regression Analysis
+# House Price Prediction – Regression Analysis
 
 ## Overview
 This project predicts housing prices using regression techniques and evaluates model assumptions, multicollinearity, and model complexity.
@@ -11,9 +11,9 @@ Models implemented:
 - PCA + Linear Regression
 
 ## Dataset
-- Kaggle US Housing Dataset
+- Kaggle USA Housing Dataset
 - Target variable: Price
-- Dropped non-numeric Address column
+- Dropped non-numeric 'Address' column
 
 ## Key Results
 
