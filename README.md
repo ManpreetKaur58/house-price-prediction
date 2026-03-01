@@ -1,32 +1,29 @@
-House Price Prediction – Regression Analysis
 
+# 🏠 House Price Prediction – Regression Analysis
+
+## Overview
 This project predicts housing prices using regression techniques and evaluates model assumptions, multicollinearity, and model complexity.
 
-Models compared:
-Simple Linear Regression
-Multiple Linear Regression
-Polynomial Regression
-PCA + Linear Regression
+Models implemented:
+- Simple Linear Regression
+- Multiple Linear Regression
+- Polynomial Regression
+- PCA + Linear Regression
 
-Dataset:
-Kaggle USA Housing Dataset 
-Target: 'Price'
-Dropped non-numeric 'Address' column
+## Dataset
+- Kaggle US Housing Dataset
+- Target variable: Price
+- Dropped non-numeric Address column
 
-Key Findings (EDA):
-Avg Area Income shows strongest correlation with Price (~0.64).
-Most relationships appear linear.
-High multicollinearity observed among predictors.
+## Key Results
 
-Model Performance:
-Model	R²	RMSE
-Simple Linear Regression	0.39	275,603
-Multiple Linear Regression	0.91	99,971
-PCA + Linear Regression	0.87	126,257
+| Model                      | R²   | RMSE     |
+|----------------------------|------|----------|
+| Simple Linear Regression   | 0.39 | 275,603  |
+| Multiple Linear Regression | 0.91 | 99,971   |
+| PCA + Linear Regression    | 0.87 | 126,257  |
 
-Multiple Linear Regression achieved the best performance.
-Polynomial regression showed overfitting at higher degrees.
-PCA reduced multicollinearity but slightly decreased accuracy.
+Multiple Linear Regression achieved the best performance. Polynomial regression demonstrated overfitting at higher degrees.
 
-Tools Used:
+## Tools Used
 Python, Pandas, NumPy, Matplotlib, Scikit-learn
